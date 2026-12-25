@@ -311,7 +311,7 @@ Nano (XNO) is a feeless, instant, peer-to-peer digital currency launched in 2015
 
 **Settlement properties relevant to agentic commerce.** A Nano payment settles in a single block (~sub-second), with no gas, no protocol fee, and no intermediary — the sender's own send is the settlement. Because settlement is final in one block, there is no reorg window and no confirmation-depth policy branch; the settlement block is simultaneously the authorization proof and the receipt. Fixed supply is 133,248,297 XNO (1 XNO = 10^30 raw, the smallest unit), issued through a captcha faucet that ended in 2017 — no new issuance, no miner extractable value.
 
-**Adoption in agent-payment tooling.** Nano is integrated into existing x402-ecosystem tooling: the Nano exact-scheme facilitator (pursekeeper/x402-nano-exact) and self-custodied Nano x402 merchant and client tooling (Feeless402/feeless402) provide a tested, live feeless lane alongside USDC-on-Base and USDC-on-Solana settlements. Public read-only RPC nodes (rpc.nano.to) serve verification.
+**Adoption in agent-payment tooling.** Nano is integrated into existing x402-ecosystem tooling: the Nano exact-scheme facilitator (pursekeeper/x402-nano-exact) provides a feeless lane alongside USDC-on-Base and USDC-on-Solana settlements. Public read-only RPC nodes (for example rainstorm.city/api) serve verification.
 
 **Reality check.** As with x402 (§4.7), headline adoption should be weighed against live throughput. Nano's value to agentic commerce is architectural — feeless, single-block-final settlement at any payment size — rather than a volume figure today. The testable claim is the rail's properties (a sub-second, zero-fee send), not a volume metric.
 
